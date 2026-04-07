@@ -1,3 +1,21 @@
+# Day 1: Zen-State Quote Engine 🧠
+A clean, responsive random quote generator built to master Angular's modern reactivity.
+
+### 🚀 Features
+- Fetches real-time data from Quotable API.
+- Built with **Angular Signals** for optimized rendering.
+- Fully responsive UI.
+
+### 🛠️ Tech Stack
+- **Framework:** Angular 19+
+- **Reactivity:** Signals & RxJS
+- **Styling:** SCSS / Tailwind
+- **API:** https://dummyjson.com/quotes/random
+
+---
+*Part of my 60-Day Frontend Challenge.*
+
+
 # QuoteGenerator
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.6.
