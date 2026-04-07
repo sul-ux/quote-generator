@@ -1,0 +1,53 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.quote-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  max-width: 500px;
+  text-align: center;
+
+  .content {
+    font-size: 1.5rem;
+    font-style: italic;
+    color: #2d3436;
+    margin-bottom: 1rem;
+  }
+
+  .author {
+    font-weight: bold;
+    color: #636e72;
+    margin-bottom: 1.5rem;
+  }
+
+  .tag {
+    background: #f1f2f6;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin: 0 5px;
+    color: #74b9ff;
+  }
+
+  button {
+    margin-top: 2rem;
+    padding: 10px 25px;
+    background: #6c5ce7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover { background: #a29bfe; }
+    &:disabled { background: #dfe6e9; cursor: not-allowed; }
+  }
+}
